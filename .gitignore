@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+kit/
+kit.json
+kit.tar.gz
